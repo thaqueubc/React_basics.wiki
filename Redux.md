@@ -14,6 +14,7 @@
         ![redux provider](https://github.com/thaqueubc/React_basics/blob/master/images/r8.JPG)
    - Creating Redux Action:
      - Create an action creator function. In this example, createTodo is the action creator function and CREATE_TODO is the action type.
+       <br />
          ![action creator](https://github.com/thaqueubc/React_basics/blob/master/images/r10.JPG)
    - Create Reducer:
      - A Reducer takes two arguments: state and action
