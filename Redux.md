@@ -13,6 +13,10 @@
    - Update the index.js as follows: (wrap the App component inside of a provider) <br />
         ![redux provider](https://github.com/thaqueubc/React_basics/blob/master/images/r8.JPG)
    - Creating Redux Action:
-     - Create an action creator function. In this example, createTodo is the action creator function.
+     - Create an action creator function. In this example, createTodo is the action creator function and CREATE_TODO is the action type.
          ![action creator](https://github.com/thaqueubc/React_basics/blob/master/images/r10.JPG)
+   - Create Reducer:
+     - A Reducer takes two arguments: state and action
+     - When any action is triggered from anywhere of the code the reducer is called and the two arguments are passed to the reducer.
+
  
