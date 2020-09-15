@@ -3,6 +3,8 @@
 
 ## How does Redux work?
    - The component can only interact with the by triggering Redux Actions.
+       ![work flow](https://github.com/thaqueubc/React_basics/blob/master/images/r4.JPG)
+        <br /> 
        ![work flow](https://github.com/thaqueubc/React_basics/blob/master/images/r6.JPG)
 ## Adding Redux to the React app:
    - In the terminal type **npm install redux react-redux**.
