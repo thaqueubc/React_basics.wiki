@@ -19,5 +19,6 @@
    - Create Reducer:
      - A Reducer takes two arguments: state and action
      - When any action is triggered from anywhere of the code the reducer is called and the two arguments are passed to the reducer.
+     - Use switch case and set the default case to **return state** so that if no change happens it can return the current state. Otherwise Redux will throw an error.
 
  
