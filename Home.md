@@ -10,3 +10,4 @@
     
 ## Deploy React application to IIS:
    - Good Reference: https://dev.to/sumitkharche/how-to-deploy-react-application-on-iis-server-1ied
+   - Keep in mind, deployment does not work for port 80.
