@@ -6,8 +6,7 @@
 ## OnClick event:
    - Reference: https://upmostly.com/tutorials/pass-a-parameter-through-onclick-in-react
 
-## Passing Props:
-   - Pass parameters from one Component to other
+## onClick event without passing any parameter to a function:
 
      ![props](https://github.com/thaqueubc/React_basics/blob/master/images/onclick_without_param.jpg)
 
