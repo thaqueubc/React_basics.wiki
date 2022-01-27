@@ -6,13 +6,11 @@
 ## OnClick event:
    - Reference: https://upmostly.com/tutorials/pass-a-parameter-through-onclick-in-react
 
-### onClick event without passing any parameter: 
-   
-    ![props](https://github.com/thaqueubc/React_basics/blob/master/images/onclick_without_param.jpg)
+### onClick event without passing any parameter:   
+     ![props](https://github.com/thaqueubc/React_basics/blob/master/images/onclick_without_param.jpg)
 
-### onClick event passing a parameter to a function: 
-    
-    ![props](https://github.com/thaqueubc/React_basics/blob/master/images/onclick_with_param.jpg)
+### onClick event passing a parameter to a function:     
+     ![props](https://github.com/thaqueubc/React_basics/blob/master/images/onclick_with_param.jpg)
     
 
  
